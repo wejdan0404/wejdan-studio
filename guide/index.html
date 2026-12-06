@@ -336,6 +336,34 @@ footer.end{padding-block:48px;border-top:1px solid var(--border-subtle);display:
 footer.end .w{width:32px;height:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media (max-width:520px){section.ch{padding-block:56px 8px}.cover{padding-block:40px 36px}.sec-head{gap:4px 12px}}
+
+/* Brand-guide frontispiece and chapter rhythm. The cover uses the guide’s Aurora family. */
+.cover{position:relative;isolation:isolate;overflow:hidden;margin-block-start:26px;padding:clamp(23px,5vw,58px);gap:clamp(18px,3vw,32px);border:1px solid #3D4877;border-radius:clamp(20px,4vw,36px);background:linear-gradient(135deg,#0F1220 0%,#1E243F 58%,#3D4877 100%);color:#fff;box-shadow:0 16px 44px rgba(14,18,28,.20)}
+.cover::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 11% 30%,rgba(97,114,181,.52),transparent 46%);pointer-events:none}
+.cover .cover-top{align-items:center;flex-wrap:nowrap}
+.cover .w{box-sizing:content-box;width:clamp(60px,10vw,114px);color:white;padding:clamp(10px,2vw,22px);border:1px solid rgba(221,235,252,.38);border-radius:24px;background:rgba(14,18,28,.28)}
+.cover .eyebrow,.cover .sub,.cover .lede,.cover .srcline{color:#DDEBFC}
+.cover .req{color:#DDEBFC;border-color:#7587CF}
+.cover h1{font-size:clamp(34px,6.7vw,76px);line-height:1.12}
+.cover .facts{grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(221,235,252,.27);border-color:rgba(221,235,252,.27);color:white}
+.cover .facts>div{background:#222946;padding:clamp(10px,1.7vw,19px);min-width:0}
+.cover .facts>div span{color:#DDEBFC}
+.cover-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cover-link{display:inline-flex;align-items:center;gap:12px;min-height:44px;border-radius:12px;padding:7px 14px;background:#BEDAF7;color:#0E121C;text-decoration:none;font-weight:700}
+.cover-link:hover{background:#DDEBFC}
+.cover-link:focus-visible{outline-color:#fff}
+.ch>.sec-head{padding-block-start:10px;border-block-start:2px solid var(--border-subtle)}
+.ch>.sec-head .sec-no{display:grid;place-items:center;min-inline-size:38px;min-block-size:38px;padding:2px 6px;border:1px solid var(--border-subtle);border-radius:10px;background:var(--surface-subtle);color:var(--text-accent)}
+@media(max-width:680px){
+  .cover{margin-block-start:17px;padding:20px 15px}
+  .cover .cover-top{gap:9px}
+  .cover .w{width:50px;padding:8px;border-radius:14px}
+  .cover .eyebrow{font-size:10px}
+  .cover .lede{font-size:15px}
+  .cover .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){.bar-in{gap:8px}.bar-in .w{display:none}.bar-name span{display:none}.bar-back{font-size:12px;padding-inline:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -371,6 +399,7 @@ footer.end .w{width:32px;height:auto}
     <svg class="w" viewBox="0 0 227 205" role="img" aria-label="علامة W"><use href="#w"/></svg>
   </div>
   <p class="lede">هوية لتجربة المستخدم والتفاعل بين الإنسان والحاسوب والبحث وتصميم المنتجات. الدليل يجمع ملف فيقما «الهوية البصرية» في كتاب واحد مرتّب: العلامة، والألوان، والخطوط، والأنماط، والمكوّنات، والقوالب، والصوت، والحوكمة. كل قيمة هنا منقولة من المصدر كما هي، وما لم يُقرأ بوضوح يبقى معلّمًا <span class="req">[CONTENT REQUIRED]</span>.</p>
+  <div class="cover-actions"><a class="cover-link" href="#contents">تصفّحي فصول الدليل <span aria-hidden="true">↓</span></a></div>
   <div class="facts">
     <div><b class="mono">1</b><span>علامة واحدة: W</span></div>
     <div><b class="mono">4</b><span>ألوان أساسية</span></div>

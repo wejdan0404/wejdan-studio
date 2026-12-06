@@ -131,3 +131,61 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;min-height:36px;di
 .offscreen{position:fixed;top:0;left:-30000px;pointer-events:none}
 footer.site{margin-top:40px;color:var(--muted);font-size:13px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+/* Studio refresh: the documented Aurora accent, quiet chrome, and one hero object. */
+.topbar .in{gap:clamp(6px,1vw,12px)}
+#brandMark{padding:5px;border-radius:12px;background:var(--surface2);border:1px solid var(--line)}
+.topbar .brand b{font-size:clamp(13px,2.8vw,17px)}
+.topbar .btn{padding-inline:clamp(8px,2vw,14px)}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin:24px 0 28px;border-radius:clamp(20px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:clamp(18px,4vw,64px);row-gap:clamp(16px,2.7vw,36px);padding:clamp(24px,4.4vw,64px);background:linear-gradient(135deg,#0F1220 0%,#1E243F 58%,#3D4877 100%);border-color:#3D4877;color:#fff;box-shadow:0 18px 40px rgba(14,18,28,.19)}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 12% 42%,rgba(97,114,181,.44),transparent 50%);pointer-events:none}
+.hero .hero-kicker{font-size:13px;font-weight:600;color:#DDEBFC;display:flex;align-items:center;gap:9px;margin-block-end:13px}
+.hero-kicker span{width:7px;height:7px;background:#BEDAF7;transform:rotate(45deg)}
+.hero h1{font-family:"Thmanyah Serif Text","Noto Naskh Arabic","Source Serif 4",serif;font-size:clamp(36px,6vw,80px);font-weight:700;letter-spacing:-.025em;line-height:1.12;margin-block-end:14px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#BEDAF7}
+.hero .hero-copy>p:not(.hero-kicker){color:#E2E5EC;max-width:42ch;font-size:clamp(14px,1.55vw,18px)}
+.hero-browse{margin-block-start:20px;display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;padding:8px 16px;border:1px solid #BEDAF7;border-radius:12px;background:#BEDAF7;color:#0E121C;font-weight:700;cursor:pointer}
+.hero-browse:hover{background:#DDEBFC}
+.hero-browse:focus-visible{outline-color:white}
+.hero-showcase{position:relative;min-width:0;min-height:clamp(220px,27vw,365px);display:grid;place-items:center}
+.hero-showcase::before{content:"";position:absolute;inset:6% 10%;border:1px solid rgba(221,235,252,.25);border-radius:50%;transform:rotate(-17deg);pointer-events:none}
+.showcase-card{width:min(66%,235px);aspect-ratio:5 / 6;border-radius:clamp(12px,2vw,24px);box-shadow:0 20px 46px rgba(4,9,24,.46);position:relative;padding:clamp(11px,1.5vw,20px);display:flex;flex-direction:column}
+.showcase-front{transform:rotate(9deg) translate(-12%,1%);background:linear-gradient(151deg,#171D31,#2B3358 68%,#4E5C96);border:1px solid #7587CF;justify-content:space-between}
+.showcase-back{position:absolute;transform:rotate(-13deg) translate(35%,-3%);background:linear-gradient(160deg,#fff,#DDEBFC 65%,#9BC4EE);color:#2B3358;direction:ltr;border:1px solid #fff;gap:8px;justify-content:flex-end}
+.showcase-back span,.showcase-top span,.showcase-bottom{font:600 clamp(7px,1vw,11px)/1.1 "IBM Plex Sans",sans-serif;letter-spacing:.12em}
+.showcase-back i{display:block;height:2px;background:#6172B5;opacity:.5;width:42%}
+.showcase-back i:nth-last-child(2){width:29%}
+.showcase-top,.showcase-bottom{direction:ltr;display:flex;align-items:center;justify-content:space-between;gap:6px;color:#DDEBFC}
+.showcase-top img{width:clamp(20px,3vw,34px);height:auto}
+.showcase-front strong{font:700 clamp(14px,3.1vw,38px)/1.23 "Noto Naskh Arabic","Source Serif 4",serif}
+.showcase-bottom span:last-child{font-size:20px}
+.hero .stats{grid-column:1 / -1;width:100%;max-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid rgba(221,235,252,.3);padding-block-start:clamp(12px,2vw,20px)}
+.hero .stat{background:none;border:0;border-radius:0;padding:2px clamp(8px,2vw,20px);min-width:0;color:white}
+.hero .stat:first-child{padding-inline-start:0}
+.hero .stat+.stat{border-inline-start:1px solid rgba(221,235,252,.3)}
+.hero .stat b{font-size:clamp(17px,2.4vw,30px);font-variant-numeric:tabular-nums}
+.hero .stat span{color:#DDEBFC;font-size:clamp(10px,1.2vw,14px)}
+.toolbar{align-items:flex-end;padding-block-end:12px;border-bottom:1px solid var(--line)}
+.toolbar h2{font-size:clamp(20px,2.65vw,34px);line-height:1.2;margin:0;color:var(--ink)}
+.toolbar .library-kicker{font-size:11px;font-weight:700;color:var(--accent);margin:0 0 4px}
+#main{scroll-margin-block-start:85px}
+.panel{border-radius:20px}
+.card{border-radius:20px;transition:border-color .18s,box-shadow .18s}
+.card:is(:hover,:focus-within){border-color:var(--fill);box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 14%,transparent)}
+.stage{border-radius:12px}
+@media(max-width:720px){
+  .hero{grid-template-columns:minmax(0,1fr);padding:24px 18px;margin:16px 0 22px;row-gap:16px}
+  .hero-showcase{min-height:204px;margin-block-start:8px}
+  .showcase-card{width:min(50%,164px)}
+  .showcase-front strong{font-size:clamp(23px,5.4vw,33px)}
+  .hero .stats{padding-block-start:11px}
+  .toolbar{align-items:flex-start}
+}
+@media(max-width:360px){
+  .topbar .in{gap:6px;padding-inline:10px}
+  #brandMark{padding:3px}
+  .brand svg{width:25px}
+  .topbar .btn{font-size:12px;padding-inline:7px}
+  .hero .stat{padding-inline:6px}
+}
+@media(prefers-reduced-motion:reduce){.card,.hero-browse{transition:none}}

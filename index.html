@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>استوديو وجدان</title>
-<meta name="description" content="استوديو تصاميم وجدان المالكي: ٢٠٠ تصميم جاهز لمنشورات LinkedIn و X، تعدّلين النص بالضغط عليه وتحمّلين الصورة.">
+<meta name="description" content="تصاميم منشورات LinkedIn وX بهوية وجدان. اختاري تصميمًا، وعدّلي النص مباشرة، وحمّلي النتيجة.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,700;8..60,900&family=Noto+Naskh+Arabic:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=2cc35436bd">
+<link rel="stylesheet" href="assets/style.css?v=studio-visual-1">
 <script>try{var t=localStorage.getItem('wjs-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
@@ -26,9 +26,19 @@
   <!-- ========== gallery ========== -->
   <section id="viewGallery" aria-labelledby="hTitle">
     <div class="hero">
-      <div>
-        <h1 id="hTitle">اكتبي، اختاري التصميم، وحمّليه.</h1>
-        <p>كل تصميم هنا من نظام هوية وجدان. اضغطي على أي تصميم لفتحه، ثم اضغطي على النص نفسه لتعديله — التنسيق ثابت ولا يتغير إلا الكلام.</p>
+      <div class="hero-copy">
+        <p class="hero-kicker"><span aria-hidden="true"></span> مساحة التصميم</p>
+        <h1 id="hTitle">تصاميم منشورات.<br><em>بهوية وجدان.</em></h1>
+        <p>اختاري تصميمًا لـ LinkedIn أو X، وعدّلي النص على التصميم نفسه، ثم حمّليه. تبقى الألوان والخطوط متناسقة في كل منشور.</p>
+        <button class="hero-browse" id="browseDesigns" type="button">تصفّحي التصاميم <span aria-hidden="true">↓</span></button>
+      </div>
+      <div class="hero-showcase" aria-hidden="true">
+        <div class="showcase-card showcase-back"><span>02 / X</span><i></i><i></i><i></i></div>
+        <div class="showcase-card showcase-front">
+          <div class="showcase-top"><img src="assets/brand/W-monogram-white.svg" alt=""><span>01 / LINKEDIN</span></div>
+          <strong>فكرة واضحة.<br>أثر يبقى.</strong>
+          <div class="showcase-bottom"><span>WEJDAN STUDIO</span><span>✦</span></div>
+        </div>
       </div>
       <div class="stats" id="heroStats"></div>
     </div>
@@ -75,7 +85,7 @@
       </aside>
 
       <main class="main" id="main">
-        <div class="toolbar">
+        <div class="toolbar"><div><p class="library-kicker">استوديو وجدان</p><h2 id="galleryHeading" tabindex="-1">مكتبة التصاميم</h2></div>
           <div class="count" id="count" role="status" aria-live="polite"></div>
         </div>
         <div class="grid" id="grid"></div>
@@ -128,6 +138,7 @@
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 <div class="offscreen" id="off" aria-hidden="true"></div>
 
+<script>document.getElementById("browseDesigns").addEventListener("click",function(){document.getElementById("main").scrollIntoView({behavior:"auto"});document.getElementById("galleryHeading").focus({preventScroll:true})});</script>
 <script src="assets/engine.js?v=2cc35436bd"></script>
 <script src="assets/vendor/snapdom.js"></script>
 <script src="assets/vendor/jspdf.umd.min.js"></script>
